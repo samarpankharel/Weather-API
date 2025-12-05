@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <!--Search Box-->
+    <div class="container">
+        <h1>Weather Application</h1>
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name">
+            <button id="search-button">Search</button>
+        </div>
+        <!--Weather Display-->
+        <div class="weather-display" id="weather-display">
+            <h2 id="city-name">City Name</h2>
+            <p id="temperature">Temperature: --°C</p>
+            <p id="weather-condition">Condition: --</p>
+            <p id="humidity">Humidity: --%</p>
+            <p id="wind-speed">Wind Speed: -- km/h</p>
+            <!--Extra Features-->
+            <p id="feelsLike"></p>
+            <p id="pressure"></p>
+            <p id="sunrise"></p>
+            <p id="sunset"></p>
+            <!--Use of Second API-->
+            <p id="capital"></p>
+            <p id="population"></p>
+            <p id="region"></p>
+             </div>
+            <!-- Error Message -->
+           <div id="error" class="error hidden"></div>
+    </div>
+        
+        <footer>
+            <p>API Documentation: 
+            <a href="https://openweathermap.org/current" target="_blank">
+            OpenWeatherMap Current Weather API
+            </a>
+            <br>
+             Second API Documentation:
+            <a href="https://restcountries.com/" target="_blank">
+            REST Countries API
+            </a>
+        </p>
+        
+    </footer>
+    </body>
+</html>
